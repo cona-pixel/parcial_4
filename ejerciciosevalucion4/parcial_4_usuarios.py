@@ -26,7 +26,6 @@ def validar_contrasena(contrasena):
 
 
 def ingresar_usuario():
-    """Permite ingresar un usuario validando nombre, sexo y contraseña."""
     while True:
         nombre = input("Ingrese nombre de usuario: ").lower()
 
