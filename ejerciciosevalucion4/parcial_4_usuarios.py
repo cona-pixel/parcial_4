@@ -1,11 +1,9 @@
-# FPY1101 - Parcial 4
-# Menú de usuarios con listas/diccionarios y funciones
 
 usuarios = {}
 
 
 def validar_contrasena(contrasena):
-    """Valida que la contraseña cumpla las condiciones solicitadas."""
+    
     tiene_numero = False
     tiene_letra = False
 
@@ -30,7 +28,7 @@ def validar_contrasena(contrasena):
 def ingresar_usuario():
     """Permite ingresar un usuario validando nombre, sexo y contraseña."""
     while True:
-        nombre = input("Ingrese nombre de usuario: ")
+        nombre = input("Ingrese nombre de usuario: ").lower()
 
         if nombre in usuarios:
             print("Usuario ya existe. Intente otro.")
@@ -63,7 +61,6 @@ def ingresar_usuario():
 
 
 def buscar_usuario():
-    """Busca un usuario por su nombre y muestra sus datos."""
     nombre = input("Ingrese usuario a buscar: ")
 
     if nombre in usuarios:
@@ -73,7 +70,6 @@ def buscar_usuario():
 
 
 def eliminar_usuario():
-    """Elimina un usuario si existe."""
     nombre = input("Ingrese usuario a buscar: ")
 
     if nombre in usuarios:
@@ -84,7 +80,6 @@ def eliminar_usuario():
 
 
 def mostrar_menu():
-    """Muestra el menú principal."""
     print("MENU PRINCIPAL")
     print("1.- Ingresar usuario.")
     print("2.- Buscar usuario.")
